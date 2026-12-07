@@ -1,0 +1,9 @@
+*.bak
+*.pdf
+build/
+.opencode/
+.defaults.bak*
+*.old
+sdkconfig.bak*
+sdkconfig.defaults.bak*
+main/main.c.bak*
